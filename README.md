@@ -1,28 +1,3 @@
-# AgriTracePay (Phase 3-5 core)
-
-Requires **Node.js 22.13 or newer** (built-in `node:sqlite`, no compiler needed).
-
-1. `cd backend`
-2. `npm install`
-3. `npm start` → open http://localhost:3000 (the database and sample data are created automatically on first run)
-
-On Windows you can also double-click `start.bat` in the root folder.
-
-Folder layout:
-
-```
-AgriTrace/
-├── frontend/   index.html, style.css, app.js, config.js   (frontend developer)
-├── backend/    server.js, package.json, .env.example      (backend developer)
-├── start.bat
-└── README.md
-```
-
-By default the backend also serves the `frontend/` folder, so one `npm start` runs the whole system. To run them separately, see `frontend/README.md` and `backend/README.md`.
-Delete `backend/agritracepay.db` to reset all data. Existing databases are upgraded automatically on start (new demo accounts are added, nothing is erased).
-Camera scanning needs `localhost` or HTTPS and internet access (the scanner library loads on demand); typing the batch code always works.
-Before any real deployment, set a secret: `JWT_SECRET=some-long-random-text npm start`.
-
 ## Sign up
 
 On each role's sign-in page there is a **Create a … account** link for two roles:
